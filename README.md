@@ -22,14 +22,15 @@
 前提：macOS 13 及以上；已安装官方 Charles 5.x（Charles 是商业软件，请自行持有许可）。
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/soul-cat/charles-plus/main/install.sh)
+curl -fsSLO https://raw.githubusercontent.com/soul-cat/charles-plus/main/install.sh && bash install.sh
 ```
 
-不放心直接执行远程脚本的话，分两步：
+不放心直接执行远程脚本的话，把上面的命令拆成两步，先看一眼 `install.sh` 再运行。脚本需要是磁盘上的文件，所以不能用 `curl … | bash` 的方式执行。
+
+想先确认本机能不能装：
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/soul-cat/charles-plus/main/install.sh
-bash install.sh
+curl -fsSLO https://raw.githubusercontent.com/soul-cat/charles-plus/main/install.sh && bash install.sh --check
 ```
 
 默认行为是把 `/Applications/Charles.app` 替换为增强版，原版自动备份为 `Charles 原版 x.y.z.app`。
@@ -46,10 +47,10 @@ bash install.sh
 卸载：
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/soul-cat/charles-plus/main/install.sh) --uninstall
+curl -fsSLO https://raw.githubusercontent.com/soul-cat/charles-plus/main/install.sh && bash install.sh --uninstall
 ```
 
-安装器不需要 JDK，除了下载它自己之外不联网，只读取 Charles 的应用包，包内不含任何 Charles 的代码。Charles 升级后重新运行一次安装器即可。
+安装器不需要 JDK，除了下载它自己之外不联网，只读取 Charles 的应用包，包内不含任何 Charles 的代码。Charles 升级后重新运行一次安装器即可。它检测到已经是增强版时，会基于原版备份重新生成，不会产生第二个备份。
 
 ## 版本适配
 

@@ -78,7 +78,7 @@ fi
 # 3. 取增强包
 if [[ -z "${CP_PLUS_JAR:-}" ]]; then
     CP_PLUS_JAR="${TMPDIR:-/tmp}/charles-plus.$$.jar"
-    cp_embedded_jar "$CP_PLUS_JAR" || cp_die "安装包里的增强数据缺失或已损坏，请重新下载"
+    cp_embedded_jar "$CP_PLUS_JAR" || cp_die "无法读取安装包里的增强数据"
 fi
 [[ -s "$CP_PLUS_JAR" ]] || cp_die "找不到增强包 $CP_PLUS_JAR"
 

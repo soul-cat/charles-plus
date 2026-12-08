@@ -1,0 +1,240 @@
+Mixed types	混合类型
+ModelNode is not acceptable	-
+ModelNode may only have one parent	-
+ModelNodeHit doesn't have a parent	-
+Modify	修改
+Modify Header	修改标头
+Modify Query	修改查询
+Modify Query Param	修改查询参数
+Monospaced	等宽
+More Info	更多信息
+Move Down	下移
+Move Up	上移
+Moved Permanently	-
+Mozilla Firefox Proxy	Mozilla Firefox 代理
+MozillaProxySettings Monitor	-
+MULTIPART	-
+Multipart	多部分
+Multiple attempts are not supported	不支持多次尝试
+Multiple Choices	-
+Must Understand	-
+Negotiate	-
+NestHost	-
+NestMembers	-
+Network Authentication Required	-
+New Array	新建数组
+New Charles Proxy Version	新版 Charles Proxy
+New Charles Proxy version available	有新版 Charles Proxy 可用
+New Custom Header Column	新建自定义标头列
+New Object	新建对象
+New Primitive	新建基元值
+New Throttle Preset	新建限速预设
+New Value	新建值
+No (Client connection kept alive)	否（客户端连接保持活动）
+No (Client session resumed, server session restarted)	否（客户端会话已恢复，服务器会话已重启）
+No (Server session restarted, client connection kept alive)	否（服务器会话已重启，客户端连接保持活动）
+No Caching	无缓存
+No Certificate	无证书
+No certificate selected	未选择证书
+No CharlesFrame found in activate()	-
+No Content	-
+No matching certificates found	未找到匹配的证书
+No platform-specific strings bundle found	-
+No suitable topmost window found	-
+Non-Authoritative Information	-
+NoStripes	-
+Not a valid pcap file	不是有效的 pcap 文件
+Not Acceptable	-
+Not eligible for body rules	不适用于主体规则
+Not Extended	-
+Not Found	-
+Not Implemented	-
+Not Modified	-
+Not Valid After	失效日期
+Not Valid Before	生效日期
+Not Yet	-
+NotInset	-
+Number	-
+ON2 VP6	-
+Only Ethernet pcap files are supported	仅支持 Ethernet pcap 文件
+Open a new session	打开新会话
+Open Descriptor Registry	打开描述符注册表
+Open Failed	打开失败
+Open Gist after publishing	发布后打开 Gist
+Open in Terminal	在终端中打开
+Options	选项
+OPTIONS	-
+Origin	-
+Other attributes	其他属性
+Overview	概览
+Packages	-
+Parameters	参数
+Parse Failed	解析失败
+Partial Content	-
+Partial response missing a Content-Range header	部分响应缺少 Content-Range 标头
+Password	密码
+Payment Required	-
+PEM Encoded Certificates	PEM 编码的证书
+PEM Encoded Private Key	PEM 编码的私钥
+Permanent Cookies	永久 Cookie
+Permanent Redirect	-
+PermittedSubclasses	-
+PipeInfo	-
+PKCS12	-
+Please choose the rule type	请选择规则类型
+Please enter a replacement status code	请输入替换状态码
+Port Forwarding	端口转发
+Pragma	-
+Precondition Failed	-
+Precondition Required	-
+Prefer IPv6 addresses when connecting to dual-stack hosts	连接到双栈主机时优先使用 IPv6 地址
+PREFERENCES	-
+Preferences	偏好设置
+Preparing flat look and feel	正在准备扁平外观
+Preparing macOS look and feel	正在准备 macOS 外观
+Preserve base path	保留基础路径
+Preserve host in header fields	在标头字段中保留主机
+Preset Name	预设名称
+Primitive Value	基元值
+Private key does not match public key from primary certificate	私钥与主证书的公钥不匹配
+Processing	-
+Processing Instruction	处理指令
+Profiles	配置方案
+Prompt to allow unauthorized connections	提示允许未授权的连接
+Prompt to save sessions	提示保存会话
+PROTO3	-
+PROTOBUF	-
+Protocol	-
+PROTOCOL	-
+Protocol Buffers	Protocol Buffers
+Protocols	-
+Proxy Authentication Required	-
+Proxy server requires a password	代理服务器需要密码
+Proxying	代理中
+Public	-
+Public Key Algorithm	公钥算法
+Publish Gist	发布 Gist
+Publish Limit	发布限制
+Purchase a License	购买许可证
+Q6uKCvhD6AmtSNn7rAGxrN8pv9t93	-
+Query String	查询字符串
+Quit Charles	退出 Charles
+Quoted string doesn't start with quote	带引号字符串未以引号开头
+Range Not Satisfiable	-
+ReadOnly	-
+Received	已接收
+Received response	已接收响应
+Received response body	已接收响应主体
+Receiving	正在接收
+Receiving request header…	正在接收请求标头…
+Receiving response body	正在接收响应主体
+Receiving response body…	正在接收响应主体…
+Record	录制
+Recording	录制
+Recording Limits	录制限制
+Recording Size Limit	录制大小限制
+Recording started	录制已开始
+Recording Stopped	录制已停止
+Recording stopped	录制已停止
+Recording stopped while transaction was in progress	事务进行中录制已停止
+Reduced connection quality	降低连接质量
+Referer	-
+Register	注册
+Registry	-
+Regular expression	正则表达式
+Reliability	-
+Remember	记住
+Remember Password	记住密码
+Remember password	记住密码
+Remote Address	远程地址
+Remote Host	远程主机
+Remote IP	远程 IP
+Remote Port	远程端口
+Remove	移除
+Remove certificate	移除证书
+Remove Header	移除标头
+Remove Preset	移除预设
+Remove Query	移除查询
+Remove Query Param	移除查询参数
+Removing invalid default CA certificate	正在移除无效的默认 CA 证书
+Repeat	重发
+Repeat & Validate	重发并验证
+Repeat Advanced…	高级重发…
+Repeat context closed	重发上下文已关闭
+Repeating 32-bit	重复 32 位
+Repeating 64-bit	重复 64 位
+Repeating length-delimited	重复长度限定
+Repeating sub-message	重复子消息
+Repeating Varint	重复 Varint
+Replace	替换
+Replace All	全部替换
+Replace all	全部替换
+Replace Existing File	替换现有文件
+Replace Existing Files	替换现有文件
+Replace first	替换第一个
+Req Bdy Size	请求主体大小
+Req Enc	请求编码
+Req End	请求结束
+Req Hdr Size	请求标头大小
+Req Hshk Size	请求握手大小
+Req Size	请求大小
+REQUEST	-
+Request	请求
+Request aborted by breakpoint	请求已被断点中止
+Request Body	请求主体
+Request Body Size	请求主体大小
+Request Body Size (bytes)	请求主体大小 (bytes)
+Request Complete Time	请求完成时间
+Request Compression	请求压缩
+Request Content Encoding	请求内容编码
+Request Duration	请求耗时
+Request Duration (ms)	请求耗时 (ms)
+Request End Time	请求结束时间
+Request Handshake Size	请求握手大小
+Request Handshake Size (bytes)	请求握手大小 (bytes)
+Request Header	请求标头
+Request Header Fields Too Large	-
+Request Header Size	请求标头大小
+Request Header Size (bytes)	请求标头大小 (bytes)
+Request is not a SOAP Envelope	请求不是 SOAP Envelope
+Request Method	请求方法
+Request Size	请求大小
+Request Speed	请求速度
+Request Start Time	请求开始时间
+Request Timeout	请求超时
+Request Type	请求类型
+Request type	请求类型
+Requested	已请求
+Requests	请求
+Reset Charles Secure Store	重置 Charles 安全存储
+Reset Content	重置内容
+Reset Secure Store	重置安全存储
+Reset Warnings	重置警告
+Resolving	正在解析
+Resolving remote host	正在解析远程主机
+Resolving remote host…	正在解析远程主机…
+Resource	资源
+Resp Bdy Size	响应主体大小
+Resp Enc	响应编码
+Resp Hdr Size	响应标头大小
+Resp Hshk Size	响应握手大小
+Resp Size	响应大小
+Resp Start	响应开始
+RESPONSE	-
+Response	响应
+Response aborted by breakpoint	响应已被断点中止
+Response Body	响应主体
+Response Body Size	响应主体大小
+Response Body Size (bytes)	响应主体大小 (bytes)
+Response Code	响应码
+Response Compression	响应压缩
+Response Content Encoding	响应内容编码
+Response Duration	响应耗时
+Response Duration (ms)	响应耗时 (ms)
+Response End Time	响应结束时间
+Response Handshake Size	响应握手大小
+Response Handshake Size (bytes)	响应握手大小 (bytes)
+Response Header	响应标头
+Response Header Size	响应标头大小
+Response Header Size (bytes)	响应标头大小 (bytes)
+Response is not a SOAP Envelope	响应不是 SOAP Envelope

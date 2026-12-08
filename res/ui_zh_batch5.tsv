@@ -1,0 +1,216 @@
+Abort	中止
+Add	添加
+Agree	同意
+Akor	-
+Allow	允许
+AMF Dumps	AMF 转储
+AMF Message	AMF 消息
+AMF Object	AMF 对象
+AMF RPC	AMF RPC
+AOAp	-
+Apply	应用
+Audio	音频
+Aypx	-
+Basic	基本
+Body	正文
+Buy	购买
+Cache	缓存
+Cbki	-
+Chars	字符数
+Chart	图表
+Clear	清除
+Close	关闭
+Code	代码
+Color	颜色
+Copy	复制
+Copy URL	复制 URL
+Cut	剪切
+Data	数据
+Date	日期
+Deny	拒绝
+Disable SSL Proxying	停用 SSL 代理
+DNS Duration	DNS 耗时
+DNS Duration (ms)	DNS 耗时 (ms)
+DNS Spoofing	DNS 欺骗
+Done	完成
+East	东
+EDCg	-
+Edit Client SSL Certificate	编辑客户端 SSL 证书
+Edit DNS Spoof	编辑 DNS 欺骗
+Enable HTTP proxying over SOCKS	启用经 SOCKS 的 HTTP 代理
+Enable SOCKS proxy	启用 SOCKS 代理
+Enable SSL Proxying	启用 SSL 代理
+Enable transparent HTTP proxying	启用透明 HTTP 代理
+End	结束
+EQGb	-
+Error	错误
+Error exporting JSON data	导出 JSON 数据出错
+Error importing JSON data	导入 JSON 数据出错
+Error loading charles XML configuration	加载 Charles XML 配置出错
+ETag	-
+Failed to parse metadata XML	解析元数据 XML 失败
+Fault	故障
+FGal	-
+Field	字段
+File	文件
+Find	查找
+Flags	标志
+Flow	流
+Focus	聚焦
+Font	字体
+Fonts	字体
+Form	表单
+Found	-
+FPIv	-
+From	来源
+Gone	-
+HAyc	-
+Help	帮助
+Hex	十六进制
+Host	主机
+HSia	-
+HTTP Archive	HTTP 归档
+HTTP Proxy	HTTP 代理
+HTTP Proxy Mode	HTTP 代理模式
+HTTP Proxy Port	HTTP 代理端口
+HTTP Trace File	HTTP 跟踪文件
+HTTP Trace Files	HTTP 跟踪文件
+HTTP Version Not Supported	-
+IBAe	-
+Icon	图标
+IEtj	-
+IHLb	-
+Image	图片
+Include default HTTP ports (80, 443, 8080, 8443)	包含默认 HTTP 端口 (80, 443, 8080, 8443)
+Info	信息
+Init	初始化
+Install Charles SSL root certificate in iOS simulators	在 iOS 模拟器中安装 Charles SSL 根证书
+Invalid validator URL	验证器 URL 无效
+Ixfe	-
+IZfy	-
+JSON Dumps	JSON 转储
+JSON Header	JSON 标头
+JSON Session File	JSON 会话文件
+JSON Summary File	JSON 摘要文件
+JSON Text	JSON 文本
+JXja	-
+JYye	-
+KNQo	-
+KUKm	-
+KWni	-
+Label	标签
+LGUi	-
+Limit WebSocket transaction history	限制 WebSocket 事务历史
+Linux	Linux
+LJAm	-
+Long	长
+LYEy	-
+Mac	Mac
+Manage client SSL certificates	管理客户端 SSL 证书
+Match	匹配
+Max	最大
+Max WebSocket Messages	WebSocket 消息上限
+Mean	平均
+Migrating legacy base64 encoded SSL certificate file	正在迁移旧版 Base 64 编码的 SSL 证书文件
+Min	最小
+Musr	-
+Name	名称
+New	新建
+None	无
+North	北
+Notes	备注
+Null	空
+OAuth	-
+OMDi	-
+OPvq	-
+OWTf	-
+Panel	面板
+Part	部分
+Paste	粘贴
+Path	路径
+Pepw	-
+Port	端口
+Protobuf	-
+Protobuf Text	Protobuf 文本
+Proxy	代理
+QOHf	-
+Quit	退出
+Raw	原始
+Ready	就绪
+Redo	重做
+Regex	正则表达式
+Req	请求
+Request URL	请求 URL
+Res	响应
+Reset	重置
+Rewrite Set XML Files	改写集 XML 文件
+Root	根
+RTId	-
+Save	保存
+Save WebSocket Messages…	保存 WebSocket 消息…
+Scope	范围
+SIGq	-
+Size	大小
+Sizes	大小
+Skip	跳过
+SOCKS Proxy	SOCKS 代理
+SOCKS Proxy Mode	SOCKS 代理模式
+SOCKS Proxy Port	SOCKS 代理端口
+SOCKS Proxy Server	SOCKS 代理服务器
+SOCKS Transparent HTTP proxying ports	SOCKS 透明 HTTP 代理端口
+Sost	-
+South	南
+Speed	速度
+SSL Certificate Password	SSL 证书密码
+SSL Duration (ms)	SSL 耗时 (ms)
+SSL Handshake Duration	SSL 握手耗时
+SSL Proxying	SSL 代理
+SSL Proxying enabled for this host	已为此主机启用 SSL 代理
+Start	开始
+Stop	停止
+Style	样式
+Table	表格
+Tag	标签
+Tags	标签
+Tall	高
+Text	文本
+TEZz	-
+The data could not be parsed as AMF	无法将数据解析为 AMF
+Time	时间
+TLS Handshake	TLS 握手
+TLS Handshakes	TLS 握手
+Tools	工具
+Total	合计
+Tree	树
+Tylu	-
+Type	类型
+Types	类型
+UBuw	-
+UHZp	-
+UKgy	-
+Unable to open OAuth token URI	无法打开 OAuth 令牌 URI
+Undo	撤销
+Unexpected default certificate exception while setting up SSL CA	设置 SSL CA 时出现意外的默认证书异常
+Unexpected security exception while setting up SSL CA	设置 SSL CA 时出现意外的安全异常
+Unexpected URI syntax exception in transaction	事务中出现意外的 URI 语法异常
+Unsn	-
+URI Too Long	-
+Urkp	-
+URL Encoded	URL 编码
+Use HTTP proxy	使用 HTTP 代理
+Use SOCKS proxy	使用 SOCKS 代理
+Valid	有效
+Value	值
+VFGu	-
+Video	视频
+View	查看
+WebSocket	WebSocket
+Where	位置
+Wide	宽
+Width	宽度
+XML document is not a Charles session	XML 文档不是 Charles 会话
+XML Session File	XML 会话文件
+XML Summary File	XML 摘要文件
+XML Text	XML 文本
+Yes	是
+Zkta	-

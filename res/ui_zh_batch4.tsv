@@ -1,0 +1,237 @@
+Response Size	响应大小
+Response Speed	响应速度
+Response Start Time	响应开始时间
+Response Status	响应状态
+Response Type	响应类型
+Response type	响应类型
+Responses	响应
+Restore Defaults	恢复默认设置
+Restoring proxy settings	正在恢复代理设置
+Result	结果
+Results	结果
+Return 403 response	返回 403 响应
+Reused	已复用
+Reverse Proxies	反向代理
+Revert	还原
+Rewrite	改写
+Rewrite Action	改写操作
+Rewrite redirects	改写重定向
+Rewrite Rule	改写规则
+Rewrite Set	改写集
+Rewrite Tool	改写工具
+RFC2253	-
+RoamingState	-
+Root node must be a ContentNode	-
+RuntimeInvisibleAnnotations	-
+RuntimeInvisibleParameterAnnotations	-
+RuntimeInvisibleTypeAnnotations	-
+RuntimeVisibleAnnotations	-
+Save All	全部保存
+Save All…	全部保存…
+Save editor should not have thrown an exception	-
+Save Error	保存错误
+Save Failed	保存失败
+Save First	先保存
+Save Interval	保存间隔
+Save Last	最后保存
+Save Request…	保存请求…
+Save Response…	保存响应…
+Save To	保存到
+Saving files…	正在保存文件…
+Saving Settings	正在保存设置
+Scope Bar Tabbed Pane UI	-
+ScreenVideo	-
+ScreenVideo V2	-
+Search phases already complete	-
+Searching…	正在搜索…
+SECONDS	-
+Secret	密钥
+Secure	安全
+Secure Web Proxy (HTTPS)	安全网页代理 (HTTPS)
+Secure Web Proxy Server	安全网页代理服务器
+See Other	-
+Select	选择
+Select a directory to save into	选择要保存到的目录
+Select a file or directory for the root of the mapping	选择一个文件或目录作为映射的根
+Select all	全选
+Selected	已选择
+Selected file exceeds the maximum file size of 128 MB	所选文件超过 128 MB 的最大文件大小限制
+SELECTION	-
+Sending	正在发送
+Sending request body	正在发送请求正文
+Sending request body…	正在发送请求正文…
+Sending request header	正在发送请求头
+Sending request header…	正在发送请求头…
+Sequence	序列
+Sequence Settings	序列设置
+Serial Number	序列号
+Server	服务器
+Server Certificates	服务器证书
+Server Chosen	服务器选定
+Server Session ID	服务器会话 ID
+ServerBeginResponse	-
+ServerConnected	-
+ServerDoneResponse	-
+ServerGotRequest	-
+Service Unavailable	-
+Session	会话
+SESSION	-
+Session Cookies	会话 Cookie
+Session ID	会话 ID
+Session Resumed	会话已恢复
+SessionFlag	-
+SessionTimers	-
+Set Cookie	-
+SetCookieEditor only supports HttpFields	-
+Settings	设置
+SettingsDialog must have at least one panel	-
+SEVERE	-
+SHA256WITHRSA	-
+ShortDescription	-
+Show Charles	显示 Charles
+Show Charles icon in the menu bar	在菜单栏显示 Charles 图标
+Show in Sequence	在序列中显示
+Show in Structure	在结构中显示
+Show line numbers	显示行号
+Show memory usage	显示内存占用
+Show results in a new Session	在新会话中显示结果
+Show system tray icon	在系统托盘显示图标
+Show whitespace	显示空白字符
+Signature	签名
+Single Message	单条消息
+SmallIcon	-
+SOAPAction	-
+SOCKSPort	-
+Sorenson H263	-
+Sort By	排序方式
+SORTED	-
+Stability	稳定性
+Stack Trace	堆栈跟踪
+StackMapTable	-
+Start on a multiple of the Save interval	在保存间隔的整数倍时间点开始
+Start Port	起始端口
+Start throttling	启动限速
+Start Time	开始时间
+Starting Proxy Server	正在启动代理服务器
+Starting Tools	正在启动工具
+Startup	启动
+Status	状态
+STATUS	-
+Stream	流
+STRING	-
+String	字符串
+Structure	结构
+Stylesheet	样式表
+Summary	摘要
+SwingSelectedKey	-
+Switching Protocols	-
+Tabbed pane component not created by a TransactionViewerComponent	-
+Table rows	表格行数
+TableHeader	-
+Target	目标
+TCPConnectTime	-
+TCPPacket destAddress invalid length	-
+TCPPacket sourceAddress invalid length	-
+Temporary Redirect	-
+Terminal	终端
+Terminate	终止
+Text to find	要查找的文本
+TextArea	-
+The certificate store already exists	证书存储已存在
+The certificate store does not exist	证书存储不存在
+The certificate store has been deleted	证书存储已删除
+The certificate store is already initialised	证书存储已初始化
+The certificate store is locked and the store cannot ask for passwords	证书存储已锁定，无法请求输入密码
+The quality range for unstable connections	不稳定连接的质量范围
+The quick brown fox jumped	-
+This reference has no source	-
+Throttle	限速
+Throttling	限速
+Throttling started	限速已启动
+Throttling Stopped	限速已停止
+Throttling stopped	限速已停止
+Timed out testing if the proxy helper is available	测试代理助手是否可用时超时
+Timeline	时间线
+Timespan	时间跨度
+Timing	计时
+Too Early	-
+Too many ports in start port to end port range	起始端口到结束端口范围内端口过多
+Too Many Requests	-
+Total Duration	总时长
+Total Size	总大小
+Transaction	事务
+Transaction body failed to create a file to store large body	-
+Transaction body failed to store in memory	-
+Transaction connected twice?	-
+Transaction was manually terminated	事务已被手动终止
+Transactions	事务
+Unable to parse certificate chain	无法解析证书链
+Unable to parse private key	无法解析私钥
+Unauthorized	-
+Unavailable For Legal Reasons	-
+Uncompressed	未压缩
+Uncompressed Body	未压缩正文
+Undefined	未定义
+Unencrypted	未加密
+Unexpected bad location when searching	-
+Unexpected Error	意外错误
+Unexpected error reading content from selected file	读取所选文件内容时发生意外错误
+Unexpected error validating certificate	验证证书时发生意外错误
+Unexpected error validating certificate chain	验证证书链时发生意外错误
+Unexpected error validating private key	验证私钥时发生意外错误
+Unexpected SettingsException	-
+Unfocused	未聚焦
+Unimplemented method 'viewMessage'	-
+UNINITIALISED	-
+Unknown	未知
+Unknown Field Set	未知字段集
+Unknown fields	未知字段
+Unlock	解锁
+Unlock Secure Store	解锁安全存储
+UNLOCKED	-
+Unprocessable Content	-
+Unrecognised serialised format	-
+Unregistered	未注册
+Unsaved Changes	未存储的更改
+UNSORTED	-
+Unsupported Media Type	-
+Untitled	未命名
+Untitled Set	未命名集
+Upgrade Required	-
+Upload	上传
+Upload Bandwidth	上传带宽
+Upload Utilisation	上传利用率
+Use a dynamic port	使用动态端口
+Use external proxy servers	使用外部代理服务器
+Use GitHub Enterprise	使用 GitHub Enterprise
+Use Proxy	使用代理
+Use ranges	使用范围
+Use Regex	使用正则表达式
+User ID	用户 ID
+Username	用户名
+Using automatically generated root certificate	正在使用自动生成的根证书
+Validate	验证
+Validation	验证
+Validator	验证器
+Variant Also Negotiates	-
+Varint	-
+Version	版本
+View Request As	请求查看方式
+View Response As	响应查看方式
+Viewer Mappings	查看器映射
+Viewers	查看器
+Waiting	等待中
+Waiting for response	正在等待响应
+Waiting for response body	正在等待响应正文
+Warn when clearing a session	清空会话时警告
+WARNING	-
+Warnings	警告
+WARNINGS	-
+Web Proxy (HTTP)	网页代理 (HTTP)
+Web Proxy Server	网页代理服务器
+Whole words	全字匹配
+Windows	Windows
+Windows Proxy	Windows 代理
+Yes (Server session resumed, client connection kept alive)	是（服务器会话已恢复，客户端连接保持活动）
+Yes (Server session resumed, client session restarted)	是（服务器会话已恢复，客户端会话已重新开始）
+You must supply a private key	必须提供私钥
